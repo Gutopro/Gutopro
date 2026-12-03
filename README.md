@@ -1,43 +1,80 @@
-<!-- Nicholas Igber — GitHub Profile README -->
-<h1 align="center">Nicholas Igber</h1>
+<h1 align="center">Nicholas (Guto) Igber</h1>
 <p align="center">
-  Full-stack engineer & open source contributor building in public.<br/>
-  Blockchain tooling · Smart contracts · Developer docs
+  <b>Documentation engineer for Web3 &amp; developer tools</b><br/>
+  I write the docs developers need, and I build the tooling that keeps them correct.
 </p>
 <p align="center">
-  <img src="https://img.shields.io/badge/TypeScript-185FA5?style=flat-square&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/Rust%20%2F%20Soroban-1D9E75?style=flat-square&logo=rust&logoColor=white" />
-  <img src="https://img.shields.io/badge/Midnight%20Network-533AB7?style=flat-square" />
+  <a href="https://nickigber.com">nickigber.com</a> ·
+  <a href="https://www.linkedin.com/in/ngutor-igber-8129b042a">LinkedIn</a> ·
+  Abuja, Nigeria
 </p>
 
 ---
 
-## Open Source Contributions
+### What I do
 
-| Repository | Description | Status |
-|---|---|---|
-| [midnightntwrk/midnight-docs #593](https://github.com/midnightntwrk/midnight-docs/pull/593) | NixOS troubleshooting guide for Compact smart contract tools | ✅ Merged |
-| [GoodDollar/GoodProtocolUI #631](https://github.com/GoodDollar/GoodProtocolUI/pull/631) | GoodBridge feature — /goodbridge route with PostHog feature flag gating | ✅ Merged |
-| [petChain-Frontend #237](https://github.com/petChain/petChain-Frontend/pull/237) | Docker + Kubernetes configuration for containerized deployment | ✅ Merged |
-| stellar-bounty-board #36, #58 · Stellar-Guilds #198 | Rate limiting across write endpoints + API hardening | ✅ Merged |
+- **Docs-as-code tooling**: CI checks, linters, and automation that catch stale docs before readers do
+- **Developer documentation**: tutorials, guides, and troubleshooting for SDKs, smart contracts, and CLIs
+- **Full-stack engineering**: TypeScript, React, NestJS, Django. I build the things I document.
 
----
-
-## Skills
-
-```
-Frontend    → React, TypeScript, Next.js
-Backend     → Node.js / NestJS, Django, Express
-Blockchain  → Compact (Midnight), Rust / Soroban, Stellar
-Infra       → Docker, Kubernetes, WSL2 / Linux
-Writing     → Dev.to articles, SDK docs, Troubleshooting guides
-Currently   → Midnight dApp dev, ZK proofs, Open source
-```
+Most of my work is on the **[Midnight Network](https://midnight.network)** (privacy-preserving smart contracts in Compact) and **Stellar / Soroban**.
 
 ---
 
-> Currently building a privacy-preserving event booking dApp on Midnight Network using ZK proofs.
-> Open to open source collaboration, technical writing gigs, and Web3 roles.
+### Featured project
 
-**Contact:** nick@gutopro.dev · [@Gutopro11](https://twitter.com/Gutopro11) on X
+**[docs-drift](https://github.com/Gutopro/docs-drift-checker)**: a zero-dependency CLI and GitHub Action that catches documentation drift.
+It checks every verifiable claim in a docs site against its source of truth: the npm registry for package names and versions, the filesystem for links, and the real compiler for Compact code samples.
+On the current Midnight docs it found links broken by a reorganisation, nine code samples the current compiler rejects, and SDK pins a major version behind.
+
+`Node.js` · `GitHub Actions` · `npm registry API` · `Markdown/MDX parsing` · `Compact`
+
+---
+
+### Documentation work
+
+| Contribution | What it did |
+|---|---|
+| [midnight-docs #593](https://github.com/midnightntwrk/midnight-docs/pull/593) | NixOS troubleshooting guide for the Compact toolchain ✅ merged |
+| [midnight-docs #1239](https://github.com/midnightntwrk/midnight-docs/pull/1239) | Moved the Wallet SDK guide off a deprecated npm scope ✅ merged |
+| [metal3-docs #351](https://github.com/metal3-io/metal3-docs/pull/351) | Fixed the bare-metal operator installation link ✅ merged |
+| [acbu-backend #196](https://github.com/Pi-Defi-world/acbu-backend/pull/196) | Fixed README references ✅ merged |
+| **The Providers guide** (DEV, Midnight Aliit Fellowship) | All seven slots of the `MidnightProviders` interface, explained and revised after expert review |
+| **WSL2 setup guide** (DEV, Midnight Aliit Fellowship) | Setting up a Midnight dev environment on Windows |
+
+---
+
+### Building on Midnight
+
+| Project | |
+|---|---|
+| [Nightroom](https://github.com/Gutopro/nightroom) | Private room-rental dApp: seven Compact circuits and a dual commitment scheme. Listed in [midnight-awesome-dapps](https://github.com/midnightntwrk/midnight-awesome-dapps/pull/138) |
+| [BrowseMe](https://github.com/Gutopro/BrowseMe) | Matches businesses with investors privately: Lace wallet, investor gating, handshake flow |
+
+---
+
+### Open source engineering
+
+**28 merged pull requests across 23 repositories.** Selected:
+
+| PR | Area |
+|---|---|
+| [GoodDollar/GoodProtocolUI #631](https://github.com/GoodDollar/GoodProtocolUI/pull/631) | GoodBridge page (React) |
+| [petChain-Frontend #237](https://github.com/DogStark/petChain-Frontend/pull/237) | Docker + Kubernetes containerisation |
+| [stellabill-backend #149](https://github.com/Stellabill/stellabill-backend/pull/149) · [#151](https://github.com/Stellabill/stellabill-backend/pull/151) | HMAC-chained audit logging; JWKS cache rotation |
+| [quicklendx-protocol #1252](https://github.com/QuickLendX/quicklendx-protocol/pull/1252) | Exponential-backoff retries before webhook dead-lettering |
+| [Credence-Contracts #458](https://github.com/CredenceOrg/Credence-Contracts/pull/458) | Two-step timelocked admin transfer (Soroban) |
+| [stellar-bounty-board #36](https://github.com/ritik4ever/stellar-bounty-board/pull/36) · [#58](https://github.com/ritik4ever/stellar-bounty-board/pull/58) | Rate limiting on write endpoints; API pagination |
+
+---
+
+### Toolbox
+
+```text
+Docs       Docusaurus · MDX · Diátaxis · docs-as-code · GitHub Actions
+Languages  TypeScript · JavaScript · Python · Compact · Rust (Soroban)
+Web        React · Next.js · NestJS · Django · Supabase
+Infra      Docker · Kubernetes · Linux / WSL2 / NixOS
+```
+
+<sub>Open to documentation engineering, technical writing, and developer experience roles, and to freelance docs work for dev-tool and Web3 teams.</sub>
