@@ -26,7 +26,7 @@ Most of my work is on the **[Midnight Network](https://midnight.network)** (priv
 
 **[docs-drift](https://github.com/Gutopro/docs-drift-checker)**: a zero-dependency CLI and GitHub Action that catches documentation drift.
 It checks every verifiable claim in a docs site against its source of truth: the npm registry for package names and versions, the filesystem for links, and the real compiler for Compact code samples.
-On the current Midnight docs it found links broken by a reorganisation, nine code samples the current compiler rejects, and SDK pins a major version behind.
+On the Midnight docs it found links that the release sync had silently broken, a class of bug the existing per-PR link check can't see. Fix: [midnight-docs #1753](https://github.com/midnightntwrk/midnight-docs/pull/1753).
 
 `Node.js` · `GitHub Actions` · `npm registry API` · `Markdown/MDX parsing` · `Compact`
 
@@ -37,6 +37,7 @@ On the current Midnight docs it found links broken by a reorganisation, nine cod
 | Contribution | What it did |
 |---|---|
 | [midnight-docs #593](https://github.com/midnightntwrk/midnight-docs/pull/593) | NixOS troubleshooting guide for the Compact toolchain ✅ merged |
+| [midnight-docs #1753](https://github.com/midnightntwrk/midnight-docs/pull/1753) | Fixed standard library links broken by the Compact docs sync, and patched the sync so it can't recur 🔄 open |
 | [midnight-docs #1239](https://github.com/midnightntwrk/midnight-docs/pull/1239) | Moved the Wallet SDK guide off a deprecated npm scope ✅ merged |
 | [metal3-docs #351](https://github.com/metal3-io/metal3-docs/pull/351) | Fixed the bare-metal operator installation link ✅ merged |
 | [acbu-backend #196](https://github.com/Pi-Defi-world/acbu-backend/pull/196) | Fixed README references ✅ merged |
