@@ -1,4 +1,4 @@
-<h1 align="center">Nicholas (Guto) Igber</h1>
+<h1 align="center">Nicholas Igber</h1>
 <p align="center">
   <b>Documentation engineer for Web3 &amp; developer tools</b><br/>
   I write the docs developers need, and I build the tooling that keeps them correct.
