@@ -6,6 +6,7 @@
 <p align="center">
   <a href="https://nickigber.com">nickigber.com</a> ·
   <a href="https://www.linkedin.com/in/ngutor-igber-8129b042a">LinkedIn</a> ·
+  <a href="https://x.com/Godson_Kpp">X @Godson_Kpp</a> ·
   Abuja, Nigeria
 </p>
 
